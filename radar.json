@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T07:55:28.459745+00:00",
+  "generatedAt": "2026-11-28T20:10:58.584655+00:00",
   "topics": [
     {
       "id": "ai",
@@ -44,73 +44,84 @@
       "source": "LEPTIDIGITAL",
       "published": "2026-11-19T05:30:00+00:00",
       "kind": "opportunity",
-      "score": 7.81
+      "score": 7.64
     },
     {
-      "id": "0cfcacf0f586f1",
+      "id": "26575219468e35",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
       "title": "Loups Garous : une nouvelle saison aussi prometteuse ?",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0a88f3e4aa49faa46522be74d33852&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2floups-garous-une-nouvelle-saison-aussi-prometteuse&c=996805683113241875&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b35560604417a832e79072304e78f&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2floups-garous-une-nouvelle-saison-aussi-prometteuse&c=996805683113241875&mkt=en-us",
       "source": "Bing News",
       "published": "2026-11-27T01:43:00+00:00",
       "kind": "new",
-      "score": 5.56
+      "score": 5.38
     },
     {
-      "id": "c2c927cb5f211b",
+      "id": "88bf00c2581e7a",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
       "title": "Vedettes de Paris : 50 ans sur la Seine et un nouveau cap pour le tourisme fluvial parisien",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0a88f3e4aa49faa46522be74d33852&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fvedettes-de-paris-50-ans-sur-la-seine-et-un-nouveau-cap-pour-le-tourisme-fluvial-parisien&c=13512366058389234239&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b35560604417a832e79072304e78f&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fvedettes-de-paris-50-ans-sur-la-seine-et-un-nouveau-cap-pour-le-tourisme-fluvial-parisien&c=13512366058389234239&mkt=en-us",
       "source": "Bing News",
       "published": "2026-11-26T07:17:00+00:00",
       "kind": "new",
-      "score": 5.29
+      "score": 5.11
     },
     {
-      "id": "4e227f58e776d9",
+      "id": "7ddc4eab8d0da6",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
       "title": "We Are French Touch 2026 : 6 innovations qui révolutionnent les industries culturelles et créatives",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0a88f3e4aa49faa46522be74d33852&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fwe-are-french-touch-2026-6-innovations-qui-revolutionnent-les-industries-culturelles-et-creatives&c=18107780400924894787&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b35560604417a832e79072304e78f&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fwe-are-french-touch-2026-6-innovations-qui-revolutionnent-les-industries-culturelles-et-creatives&c=18107780400924894787&mkt=en-us",
       "source": "Bing News",
       "published": "2026-11-26T05:41:00+00:00",
       "kind": "new",
-      "score": 5.27
+      "score": 5.09
     },
     {
-      "id": "5072904be3e16d",
+      "id": "8edd490238b584",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
       "title": "Chaînes d'approvisionnement : les PME et ETI face au risque de rupture",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0a88f3e4aa49faa46522be74d33852&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fchaines-dapprovisionnement-les-pme-et-eti-face-au-risque-de-rupture&c=10129577148278866153&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b35560604417a832e79072304e78f&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fchaines-dapprovisionnement-les-pme-et-eti-face-au-risque-de-rupture&c=10129577148278866153&mkt=en-us",
       "source": "Bing News",
       "published": "2026-11-26T07:01:00+00:00",
       "kind": "news",
-      "score": 3.29
+      "score": 3.11
     },
     {
-      "id": "a04d75e9b814bd",
+      "id": "82c5f24809d66a",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
       "title": "Grands Prix CFNEWS Auvergne-Rhône-Alpes 2026",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0a88f3e4aa49faa46522be74d33852&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-evenements%2fgrands-prix-cfnews-auvergne-rhone-alpes-2026&c=17954690125232174657&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b35560604417a832e79072304e78f&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-evenements%2fgrands-prix-cfnews-auvergne-rhone-alpes-2026&c=17954690125232174657&mkt=en-us",
       "source": "Bing News",
       "published": "2026-11-25T16:00:00+00:00",
       "kind": "news",
-      "score": 3.07
+      "score": 2.89
     },
     {
-      "id": "c350c15d8e70d7",
+      "id": "fb32cfe3d72068",
+      "topic": "funding",
+      "topicLabel": "Aides & appels à projets",
+      "title": "Nos événements",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b35560604417a832e79072304e78f&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-evenements&c=13206852665148714331&mkt=en-us",
+      "source": "Bing News",
+      "published": "2026-11-25T16:00:00+00:00",
+      "kind": "news",
+      "score": 2.89
+    },
+    {
+      "id": "15e2ceb9fd9a21",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
       "title": "We Are French Touch 2026 : les meilleures punchlines de cette édition",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0a88f3e4aa49faa46522be74d33852&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fwe-are-french-touch-2026-les-meilleures-punchlines-de-cette-edition&c=1809865206855444749&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b35560604417a832e79072304e78f&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fwe-are-french-touch-2026-les-meilleures-punchlines-de-cette-edition&c=1809865206855444749&mkt=en-us",
       "source": "Bing News",
       "published": "2026-11-25T08:14:00+00:00",
       "kind": "news",
-      "score": 2.95
+      "score": 2.78
     }
   ],
   "status": "ok",
