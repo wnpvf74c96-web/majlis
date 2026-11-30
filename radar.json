@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T20:36:38.959541+00:00",
+  "generatedAt": "2026-11-30T08:32:05.806593+00:00",
   "topics": [
     {
       "id": "ai",
@@ -36,70 +36,92 @@
   ],
   "items": [
     {
-      "id": "aa473698831950",
+      "id": "8b20757b27b0a9",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
       "title": "Loups Garous : une nouvelle saison aussi prometteuse ?",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c8cdae8a2414589cc1b20cec1b730&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2floups-garous-une-nouvelle-saison-aussi-prometteuse&c=996805683113241875&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d3488c2974c57bb4f74b38671644a&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2floups-garous-une-nouvelle-saison-aussi-prometteuse&c=996805683113241875&mkt=en-us",
       "source": "Bing News",
       "published": "2026-11-27T01:43:00+00:00",
       "kind": "new",
-      "score": 5.02
+      "score": 4.85
     },
     {
-      "id": "e90143eab7f8b2",
+      "id": "e6d390ebc099b3",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
       "title": "Vedettes de Paris : 50 ans sur la Seine et un nouveau cap pour le tourisme fluvial parisien",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c8cdae8a2414589cc1b20cec1b730&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fvedettes-de-paris-50-ans-sur-la-seine-et-un-nouveau-cap-pour-le-tourisme-fluvial-parisien&c=13512366058389234239&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d3488c2974c57bb4f74b38671644a&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fvedettes-de-paris-50-ans-sur-la-seine-et-un-nouveau-cap-pour-le-tourisme-fluvial-parisien&c=13512366058389234239&mkt=en-us",
       "source": "Bing News",
       "published": "2026-11-26T07:17:00+00:00",
       "kind": "new",
-      "score": 4.76
+      "score": 4.58
     },
     {
-      "id": "144c8846f882f4",
+      "id": "b1f211a7f700f3",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
       "title": "We Are French Touch 2026 : 6 innovations qui révolutionnent les industries culturelles et créatives",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c8cdae8a2414589cc1b20cec1b730&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fwe-are-french-touch-2026-6-innovations-qui-revolutionnent-les-industries-culturelles-et-creatives&c=18107780400924894787&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d3488c2974c57bb4f74b38671644a&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fwe-are-french-touch-2026-6-innovations-qui-revolutionnent-les-industries-culturelles-et-creatives&c=18107780400924894787&mkt=en-us",
       "source": "Bing News",
       "published": "2026-11-26T05:41:00+00:00",
       "kind": "new",
-      "score": 4.73
+      "score": 4.56
     },
     {
-      "id": "ac802b6b40d6d1",
+      "id": "fe2a33729eb29f",
+      "topic": "funding",
+      "topicLabel": "Aides & appels à projets",
+      "title": "8 fabricants français de bougies et les stratégies qui font leur succès",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d3488c2974c57bb4f74b38671644a&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2f8-fabricants-francais-de-bougies-et-les-strategies-qui-font-leur-succes&c=1293071763747342742&mkt=en-us",
+      "source": "Bing News",
+      "published": "2026-11-29T16:00:00+00:00",
+      "kind": "news",
+      "score": 3.76
+    },
+    {
+      "id": "54779fd12fe030",
+      "topic": "funding",
+      "topicLabel": "Aides & appels à projets",
+      "title": "Comment l’abonnement est devenu le moteur de croissance des startups du bien-être ?",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d3488c2974c57bb4f74b38671644a&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fcomment-labonnement-est-devenu-le-moteur-de-croissance-des-startups-du-bien-etre&c=17748505816019073178&mkt=en-us",
+      "source": "Bing News",
+      "published": "2026-11-29T16:00:00+00:00",
+      "kind": "news",
+      "score": 3.76
+    },
+    {
+      "id": "264962852db294",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
       "title": "Chaînes d'approvisionnement : les PME et ETI face au risque de rupture",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c8cdae8a2414589cc1b20cec1b730&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fchaines-dapprovisionnement-les-pme-et-eti-face-au-risque-de-rupture&c=10129577148278866153&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d3488c2974c57bb4f74b38671644a&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fchaines-dapprovisionnement-les-pme-et-eti-face-au-risque-de-rupture&c=10129577148278866153&mkt=en-us",
       "source": "Bing News",
       "published": "2026-11-26T07:01:00+00:00",
       "kind": "news",
-      "score": 2.75
+      "score": 2.58
     },
     {
-      "id": "0a558a55f2e7fc",
+      "id": "52bb96ad86cbe9",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
       "title": "Grands Prix CFNEWS Auvergne-Rhône-Alpes 2026",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c8cdae8a2414589cc1b20cec1b730&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-evenements%2fgrands-prix-cfnews-auvergne-rhone-alpes-2026&c=17954690125232174657&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d3488c2974c57bb4f74b38671644a&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-evenements%2fgrands-prix-cfnews-auvergne-rhone-alpes-2026&c=17954690125232174657&mkt=en-us",
       "source": "Bing News",
       "published": "2026-11-25T16:00:00+00:00",
       "kind": "news",
-      "score": 2.53
+      "score": 2.36
     },
     {
-      "id": "9fc0bce1e3f525",
+      "id": "5a6b3726bbf4eb",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
       "title": "We Are French Touch 2026 : les meilleures punchlines de cette édition",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c8cdae8a2414589cc1b20cec1b730&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fwe-are-french-touch-2026-les-meilleures-punchlines-de-cette-edition&c=1809865206855444749&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d3488c2974c57bb4f74b38671644a&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fwe-are-french-touch-2026-les-meilleures-punchlines-de-cette-edition&c=1809865206855444749&mkt=en-us",
       "source": "Bing News",
       "published": "2026-11-25T08:14:00+00:00",
       "kind": "news",
-      "score": 2.42
+      "score": 2.25
     }
   ],
   "status": "ok",
@@ -108,7 +130,7 @@
     "SaaS & business: Google News: aucun résultat récent | Bing News: aucun résultat récent",
     "France ↔ Algérie: Google News: aucun résultat récent | Bing News: aucun résultat récent",
     "Web & freelance: Google News: aucun résultat récent | Bing News: aucun résultat récent",
-    "Économie durable: Google News: aucun résultat récent | Bing News: aucun résultat récent",
+    "Économie durable: Google News: HTTPError: HTTP Error 429: Too Many Requests | Bing News: aucun résultat récent",
     "Marché & concurrence: Google News: aucun résultat récent | Bing News: aucun résultat récent"
   ]
 }
