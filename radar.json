@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T20:55:07.692149+00:00",
+  "generatedAt": "2026-12-05T07:55:15.358167+00:00",
   "topics": [
     {
       "id": "ai",
@@ -36,92 +36,114 @@
   ],
   "items": [
     {
-      "id": "c14c921f61e2bb",
+      "id": "f3a9018451f7fc",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
       "title": "Concours Money Time 2026 : la remise des prix à Quartier Général",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1328ae6c8d4b80badaafcaa7808dc0&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fconcours-money-time-2026-la-remise-des-prix-a-quartier-general&c=8158779156573223445&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13c367c237458b915d7212024696d0&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fconcours-money-time-2026-la-remise-des-prix-a-quartier-general&c=8158779156573223445&mkt=en-us",
       "source": "Bing News",
       "published": "2026-12-02T06:40:00+00:00",
       "kind": "opportunity",
-      "score": 8.09
+      "score": 7.93
     },
     {
-      "id": "51a80363d30df5",
+      "id": "4d4d414efa62b9",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
       "title": "Loups Garous : une nouvelle saison aussi prometteuse ?",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1328ae6c8d4b80badaafcaa7808dc0&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2floups-garous-une-nouvelle-saison-aussi-prometteuse&c=996805683113241875&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13c367c237458b915d7212024696d0&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2floups-garous-une-nouvelle-saison-aussi-prometteuse&c=996805683113241875&mkt=en-us",
       "source": "Bing News",
       "published": "2026-11-27T01:43:00+00:00",
       "kind": "new",
-      "score": 3.27
+      "score": 3.11
     },
     {
-      "id": "ecbad92e537487",
+      "id": "35f897db2a6c00",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
-      "title": "Vinyle, cassette, argentique : les objets physiques reviennent à la charge",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1328ae6c8d4b80badaafcaa7808dc0&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fvinyle-cassette-argentique-les-objets-physiques-reviennent-a-la-charge&c=18140399276436831761&mkt=en-us",
+      "title": "Vedettes de Paris : 50 ans sur la Seine et un nouveau cap pour le tourisme fluvial parisien",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13c367c237458b915d7212024696d0&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fvedettes-de-paris-50-ans-sur-la-seine-et-un-nouveau-cap-pour-le-tourisme-fluvial-parisien&c=13512366058389234239&mkt=en-us",
       "source": "Bing News",
-      "published": "2026-12-01T22:10:00+00:00",
-      "kind": "news",
-      "score": 2.97
+      "published": "2026-11-26T07:17:00+00:00",
+      "kind": "new",
+      "score": 2.84
     },
     {
-      "id": "d98b418f6b5f2b",
+      "id": "94899561e481db",
+      "topic": "funding",
+      "topicLabel": "Aides & appels à projets",
+      "title": "We Are French Touch 2026 : 6 innovations qui révolutionnent les industries culturelles et créatives",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13c367c237458b915d7212024696d0&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fwe-are-french-touch-2026-6-innovations-qui-revolutionnent-les-industries-culturelles-et-creatives&c=18107780400924894787&mkt=en-us",
+      "source": "Bing News",
+      "published": "2026-11-26T05:41:00+00:00",
+      "kind": "new",
+      "score": 2.82
+    },
+    {
+      "id": "0a7d4180cc02a4",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
       "title": "5 témoignages d’entrepreneurs entendus à Quartier Général",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1328ae6c8d4b80badaafcaa7808dc0&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2f5-temoignages-dentrepreneurs-entendus-a-quartier-general-0&c=11288326695830967734&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13c367c237458b915d7212024696d0&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2f5-temoignages-dentrepreneurs-entendus-a-quartier-general-0&c=11288326695830967734&mkt=en-us",
       "source": "Bing News",
       "published": "2026-12-01T08:59:00+00:00",
       "kind": "news",
-      "score": 2.78
+      "score": 2.62
     },
     {
-      "id": "a4ca9925208b91",
+      "id": "1414d7c133095b",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
       "title": "Calendriers de l’Avent : comment ce rituel de Noël est devenu un véritable business pour les marques",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1328ae6c8d4b80badaafcaa7808dc0&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fcalendriers-de-lavent-comment-ce-rituel-de-noel-est-devenu-un-veritable-business-pour-les-marques&c=16289912328315392557&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13c367c237458b915d7212024696d0&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fcalendriers-de-lavent-comment-ce-rituel-de-noel-est-devenu-un-veritable-business-pour-les-marques&c=16289912328315392557&mkt=en-us",
       "source": "Bing News",
       "published": "2026-12-01T07:35:00+00:00",
       "kind": "news",
-      "score": 2.76
+      "score": 2.6
     },
     {
-      "id": "26c7ee78f5ca66",
+      "id": "91632646cef593",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
-      "title": "Quandela lève 130 millions d'euros pour accélérer sa feuille de route vers le calcul quantique tolérant aux fautes",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1328ae6c8d4b80badaafcaa7808dc0&url=https%3a%2f%2fpresse.bpifrance.fr%2fquandela-leve-130-millions-deuros-pour-accelerer-sa-feuille-de-route-vers-le-calcul-quantique-tolerant-aux-fautes%2f%3flang%3dfra&c=17241329003517759491&mkt=en-us",
+      "title": "Bpifrance accompagne une délégation de 23 entreprises françaises au Bénin dans le cadre du Parcours Business International",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13c367c237458b915d7212024696d0&url=https%3a%2f%2fpresse.bpifrance.fr%2fbpifrance-accompagne-une-delegation-de-23-entreprises-francaises-au-benin-dans-le-cadre-du-parcours-business-international%2f%3flang%3dfra&c=11239532331959407456&mkt=en-us",
       "source": "Bing News",
-      "published": "2026-12-01T00:51:00+00:00",
+      "published": "2026-11-30T07:00:00+00:00",
       "kind": "news",
-      "score": 2.66
+      "score": 2.24
     },
     {
-      "id": "330916f6b4b1d1",
+      "id": "a54e49ef0ed50e",
+      "topic": "funding",
+      "topicLabel": "Aides & appels à projets",
+      "title": "Comment l’abonnement est devenu le moteur de croissance des startups du bien-être ?",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13c367c237458b915d7212024696d0&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fcomment-labonnement-est-devenu-le-moteur-de-croissance-des-startups-du-bien-etre&c=17748505816019073178&mkt=en-us",
+      "source": "Bing News",
+      "published": "2026-11-29T21:24:00+00:00",
+      "kind": "news",
+      "score": 2.1
+    },
+    {
+      "id": "fec92f46a9c372",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
       "title": "8 fabricants français de bougies et les stratégies qui font leur succès",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1328ae6c8d4b80badaafcaa7808dc0&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2f8-fabricants-francais-de-bougies-et-les-strategies-qui-font-leur-succes&c=1293071763747342742&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13c367c237458b915d7212024696d0&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2f8-fabricants-francais-de-bougies-et-les-strategies-qui-font-leur-succes&c=1293071763747342742&mkt=en-us",
       "source": "Bing News",
       "published": "2026-11-29T21:21:00+00:00",
       "kind": "news",
-      "score": 2.26
+      "score": 2.1
     },
     {
-      "id": "298ead3f5613a8",
+      "id": "8d0a85ec42804a",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
-      "title": "We Are French Touch 2026 : les meilleures punchlines de cette édition",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1328ae6c8d4b80badaafcaa7808dc0&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fwe-are-french-touch-2026-les-meilleures-punchlines-de-cette-edition&c=1809865206855444749&mkt=en-us",
+      "title": "Chaînes d'approvisionnement : les PME et ETI face au risque de rupture",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13c367c237458b915d7212024696d0&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fchaines-dapprovisionnement-les-pme-et-eti-face-au-risque-de-rupture&c=10129577148278866153&mkt=en-us",
       "source": "Bing News",
-      "published": "2026-11-25T07:13:00+00:00",
+      "published": "2026-11-26T07:01:00+00:00",
       "kind": "news",
-      "score": 0.65
+      "score": 0.84
     }
   ],
   "status": "ok",
