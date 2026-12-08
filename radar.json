@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T02:08:40.892915+00:00",
+  "generatedAt": "2026-12-08T18:37:03.455930+00:00",
   "topics": [
     {
       "id": "ai",
@@ -36,70 +36,81 @@
   ],
   "items": [
     {
-      "id": "caf68bcf083a7b",
+      "id": "704f4200f78746",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
       "title": "Concours Money Time 2026 : la remise des prix à Quartier Général",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1766ac42ef41fa8a23d57f089c168b&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fconcours-money-time-2026-la-remise-des-prix-a-quartier-general&c=8158779156573223445&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b184e533faf4ff1b0d264c1b8cbfc20&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fconcours-money-time-2026-la-remise-des-prix-a-quartier-general&c=8158779156573223445&mkt=en-us",
       "source": "Bing News",
       "published": "2026-12-02T06:40:00+00:00",
       "kind": "opportunity",
-      "score": 6.97
+      "score": 6.73
     },
     {
-      "id": "8eec6cfcc88b9a",
+      "id": "ec75d7a43a4985",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
       "title": "Catch'Up du Hub : Community Led Growth : Quand la communauté devient un levier de croissance",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1766ac42ef41fa8a23d57f089c168b&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-evenements%2fcatchup-du-hub-community-led-growth-quand-la-communaute-devient-un-levier-de-croissance&c=11217931035962695588&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b184e533faf4ff1b0d264c1b8cbfc20&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-evenements%2fcatchup-du-hub-community-led-growth-quand-la-communaute-devient-un-levier-de-croissance&c=11217931035962695588&mkt=en-us",
       "source": "Bing News",
       "published": "2026-12-07T08:11:00+00:00",
       "kind": "news",
-      "score": 3.74
+      "score": 3.5
     },
     {
-      "id": "91e7dddbf3caac",
+      "id": "5bc51c5c67e8fe",
+      "topic": "funding",
+      "topicLabel": "Aides & appels à projets",
+      "title": "Il est de retour… et il est en chocolat : le loup d'Intermarché passe à l'atelier",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b184e533faf4ff1b0d264c1b8cbfc20&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fil-est-de-retour-et-il-est-en-chocolat-le-loup-dintermarche-passe-a-latelier&c=1508751813777318243&mkt=en-us",
+      "source": "Bing News",
+      "published": "2026-12-07T02:56:00+00:00",
+      "kind": "news",
+      "score": 3.42
+    },
+    {
+      "id": "b5298d6ae830bb",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
       "title": "Silent Waves lève 8 millions d'euros pour accélérer son développement industriel",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1766ac42ef41fa8a23d57f089c168b&url=https%3a%2f%2fpresse.bpifrance.fr%2fsilent-waves-leve-8-millions-deuros-pour-accelerer-son-developpement-industriel%2f%3flang%3dfra&c=3568355848570217273&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b184e533faf4ff1b0d264c1b8cbfc20&url=https%3a%2f%2fpresse.bpifrance.fr%2fsilent-waves-leve-8-millions-deuros-pour-accelerer-son-developpement-industriel%2f%3flang%3dfra&c=3568355848570217273&mkt=en-us",
       "source": "Bing News",
       "published": "2026-12-03T02:56:00+00:00",
       "kind": "news",
-      "score": 2.26
+      "score": 2.02
     },
     {
-      "id": "aee52596847c3d",
+      "id": "b0ed8ef96e37d3",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
       "title": "5 témoignages d’entrepreneurs entendus à Quartier Général",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1766ac42ef41fa8a23d57f089c168b&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2f5-temoignages-dentrepreneurs-entendus-a-quartier-general-0&c=11288326695830967734&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b184e533faf4ff1b0d264c1b8cbfc20&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2f5-temoignages-dentrepreneurs-entendus-a-quartier-general-0&c=11288326695830967734&mkt=en-us",
       "source": "Bing News",
       "published": "2026-12-01T08:59:00+00:00",
       "kind": "news",
-      "score": 1.65
+      "score": 1.41
     },
     {
-      "id": "4da5c42a0ec5e4",
+      "id": "cd0f98485a3003",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
       "title": "Calendriers de l’Avent : comment ce rituel de Noël est devenu un véritable business pour les marques",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1766ac42ef41fa8a23d57f089c168b&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fcalendriers-de-lavent-comment-ce-rituel-de-noel-est-devenu-un-veritable-business-pour-les-marques&c=16289912328315392557&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b184e533faf4ff1b0d264c1b8cbfc20&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fcalendriers-de-lavent-comment-ce-rituel-de-noel-est-devenu-un-veritable-business-pour-les-marques&c=16289912328315392557&mkt=en-us",
       "source": "Bing News",
       "published": "2026-12-01T07:35:00+00:00",
       "kind": "news",
-      "score": 1.63
+      "score": 1.39
     },
     {
-      "id": "b4c9f01218894b",
+      "id": "86017d3f24c69e",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
       "title": "8 fabricants français de bougies et les stratégies qui font leur succès",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1766ac42ef41fa8a23d57f089c168b&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2f8-fabricants-francais-de-bougies-et-les-strategies-qui-font-leur-succes&c=1293071763747342742&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b184e533faf4ff1b0d264c1b8cbfc20&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2f8-fabricants-francais-de-bougies-et-les-strategies-qui-font-leur-succes&c=1293071763747342742&mkt=en-us",
       "source": "Bing News",
       "published": "2026-11-29T21:21:00+00:00",
       "kind": "news",
-      "score": 1.13
+      "score": 0.89
     }
   ],
   "status": "ok",
