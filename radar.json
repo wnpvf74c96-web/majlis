@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T22:54:30.918259+00:00",
+  "generatedAt": "2026-12-11T15:14:19.705399+00:00",
   "topics": [
     {
       "id": "ai",
@@ -36,92 +36,92 @@
   ],
   "items": [
     {
-      "id": "1ab0c1bd3a03c9",
+      "id": "b520738b75c549",
+      "topic": "funding",
+      "topicLabel": "Aides & appels à projets",
+      "title": "Concours Money Time 2026 : la remise des prix à Quartier Général",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c134f2bd6479e8dbec66cfbd5a884&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fconcours-money-time-2026-la-remise-des-prix-a-quartier-general&c=8158779156573223445&mkt=en-us",
+      "source": "Bing News",
+      "published": "2026-12-02T06:40:00+00:00",
+      "kind": "opportunity",
+      "score": 5.72
+    },
+    {
+      "id": "f7dab1d4938b16",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
       "title": "D'ambassadeur à fondateur : Inoxtag lance sa marque",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b2daae7c34cc9bab9c1eb89ad51b7&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fdambassadeur-a-fondateur-inoxtag-lance-sa-marque&c=15228951492906965025&mkt=fr-ca",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c134f2bd6479e8dbec66cfbd5a884&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fdambassadeur-a-fondateur-inoxtag-lance-sa-marque&c=15228951492906965025&mkt=en-us",
       "source": "Bing News",
       "published": "2026-12-09T16:00:00+00:00",
       "kind": "new",
-      "score": 5.55
+      "score": 5.31
     },
     {
-      "id": "e098274db2db54",
+      "id": "bf997109189f96",
+      "topic": "funding",
+      "topicLabel": "Aides & appels à projets",
+      "title": "La parfumerie de niche fleure bon le succès",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c134f2bd6479e8dbec66cfbd5a884&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fla-parfumerie-de-niche-fleure-bon-le-succes&c=4764047932742503601&mkt=en-us",
+      "source": "Bing News",
+      "published": "2026-12-11T02:09:00+00:00",
+      "kind": "news",
+      "score": 3.81
+    },
+    {
+      "id": "109619d2cdad66",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
       "title": "Énergie : la crise pétrolière agit comme un électrochoc pour le développement des biocarburants",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b2daae7c34cc9bab9c1eb89ad51b7&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fenergie-la-crise-petroliere-agit-comme-un-electrochoc-pour-le-developpement-des-biocarburants&c=361993531107012179&mkt=fr-ca",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c134f2bd6479e8dbec66cfbd5a884&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fenergie-la-crise-petroliere-agit-comme-un-electrochoc-pour-le-developpement-des-biocarburants&c=361993531107012179&mkt=en-us",
       "source": "Bing News",
       "published": "2026-12-09T16:00:00+00:00",
       "kind": "news",
-      "score": 3.55
+      "score": 3.31
     },
     {
-      "id": "4159d3ff41c6d4",
+      "id": "bcee104e2fa6e2",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
-      "title": "5 vitrines et illuminations de Noël pour sublimer les fêtes",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b2daae7c34cc9bab9c1eb89ad51b7&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2f5-vitrines-et-illuminations-de-noel-pour-sublimer-les-fetes&c=1827450655270860498&mkt=fr-ca",
+      "title": "Téléfilms de Noël : les entreprises françaises cachées derrière vos clichés préférés",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c134f2bd6479e8dbec66cfbd5a884&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2ftelefilms-de-noel-les-entreprises-francaises-cachees-derriere-vos-cliches-preferes&c=7185177149914108287&mkt=en-us",
       "source": "Bing News",
-      "published": "2026-12-08T00:57:00+00:00",
+      "published": "2026-12-09T01:06:00+00:00",
       "kind": "news",
-      "score": 2.98
+      "score": 3.09
     },
     {
-      "id": "2b99954dd109fd",
+      "id": "1f520ba0862142",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
       "title": "8 marchés de Noël incontournables : les recettes d'un succès économique",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b2daae7c34cc9bab9c1eb89ad51b7&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2f8-marches-de-noel-incontournables-les-recettes-dun-succes-economique&c=13243282397614084826&mkt=fr-ca",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c134f2bd6479e8dbec66cfbd5a884&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2f8-marches-de-noel-incontournables-les-recettes-dun-succes-economique&c=13243282397614084826&mkt=en-us",
       "source": "Bing News",
       "published": "2026-12-07T16:00:00+00:00",
       "kind": "news",
-      "score": 2.85
+      "score": 2.61
     },
     {
-      "id": "94ce63efe75515",
+      "id": "64e53487de23a2",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
       "title": "Catch'Up du Hub : Community Led Growth : Quand la communauté devient un levier de croissance",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b2daae7c34cc9bab9c1eb89ad51b7&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-evenements%2fcatchup-du-hub-community-led-growth-quand-la-communaute-devient-un-levier-de-croissance&c=11217931035962695588&mkt=fr-ca",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c134f2bd6479e8dbec66cfbd5a884&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-evenements%2fcatchup-du-hub-community-led-growth-quand-la-communaute-devient-un-levier-de-croissance&c=11217931035962695588&mkt=en-us",
       "source": "Bing News",
       "published": "2026-12-07T08:11:00+00:00",
       "kind": "news",
-      "score": 2.74
+      "score": 2.5
     },
     {
-      "id": "c950722c82dfbc",
+      "id": "c9767324f2ad6a",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
-      "title": "Il est de retour… et il est en chocolat : le loup d'Intermarché passe à l'atelier",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b2daae7c34cc9bab9c1eb89ad51b7&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fil-est-de-retour-et-il-est-en-chocolat-le-loup-dintermarche-passe-a-latelier&c=1508751813777318243&mkt=fr-ca",
+      "title": "Silent Waves lève 8 millions d'euros pour accélérer son développement industriel",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c134f2bd6479e8dbec66cfbd5a884&url=https%3a%2f%2fpresse.bpifrance.fr%2fsilent-waves-leve-8-millions-deuros-pour-accelerer-son-developpement-industriel%2f%3flang%3dfra&c=3568355848570217273&mkt=en-us",
       "source": "Bing News",
-      "published": "2026-12-07T02:56:00+00:00",
+      "published": "2026-12-03T02:56:00+00:00",
       "kind": "news",
-      "score": 2.66
-    },
-    {
-      "id": "1b0a1c1a224dc5",
-      "topic": "funding",
-      "topicLabel": "Aides & appels à projets",
-      "title": "5 témoignages d’entrepreneurs entendus à Quartier Général",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b2daae7c34cc9bab9c1eb89ad51b7&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2f5-temoignages-dentrepreneurs-entendus-a-quartier-general-0&c=11288326695830967734&mkt=fr-ca",
-      "source": "Bing News",
-      "published": "2026-12-01T08:59:00+00:00",
-      "kind": "news",
-      "score": 0.65
-    },
-    {
-      "id": "3b482b0287d827",
-      "topic": "funding",
-      "topicLabel": "Aides & appels à projets",
-      "title": "Calendriers de l’Avent : comment ce rituel de Noël est devenu un véritable business pour les marques",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b2daae7c34cc9bab9c1eb89ad51b7&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fcalendriers-de-lavent-comment-ce-rituel-de-noel-est-devenu-un-veritable-business-pour-les-marques&c=16289912328315392557&mkt=fr-ca",
-      "source": "Bing News",
-      "published": "2026-12-01T07:35:00+00:00",
-      "kind": "news",
-      "score": 0.63
+      "score": 1.02
     }
   ],
   "status": "ok",
