@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T15:14:19.705399+00:00",
+  "generatedAt": "2026-12-12T09:40:20.373176+00:00",
   "topics": [
     {
       "id": "ai",
@@ -36,92 +36,92 @@
   ],
   "items": [
     {
-      "id": "b520738b75c549",
-      "topic": "funding",
-      "topicLabel": "Aides & appels à projets",
-      "title": "Concours Money Time 2026 : la remise des prix à Quartier Général",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c134f2bd6479e8dbec66cfbd5a884&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fconcours-money-time-2026-la-remise-des-prix-a-quartier-general&c=8158779156573223445&mkt=en-us",
-      "source": "Bing News",
-      "published": "2026-12-02T06:40:00+00:00",
-      "kind": "opportunity",
-      "score": 5.72
-    },
-    {
-      "id": "f7dab1d4938b16",
+      "id": "5babded39668a2",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
       "title": "D'ambassadeur à fondateur : Inoxtag lance sa marque",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c134f2bd6479e8dbec66cfbd5a884&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fdambassadeur-a-fondateur-inoxtag-lance-sa-marque&c=15228951492906965025&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d16878b1d4a949d31638f4c416a4b&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fdambassadeur-a-fondateur-inoxtag-lance-sa-marque&c=15228951492906965025&mkt=en-us",
       "source": "Bing News",
       "published": "2026-12-09T16:00:00+00:00",
       "kind": "new",
-      "score": 5.31
+      "score": 5.04
     },
     {
-      "id": "bf997109189f96",
+      "id": "75c5a32f516762",
+      "topic": "funding",
+      "topicLabel": "Aides & appels à projets",
+      "title": "Les vœux (très) secrets des entrepreneurs #1 – Rebecca Mamou-Stern",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d16878b1d4a949d31638f4c416a4b&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fles-voeux-tres-secrets-des-entrepreneurs-1-rebecca-mamou-stern&c=13737133026415685924&mkt=en-us",
+      "source": "Bing News",
+      "published": "2026-12-11T08:29:00+00:00",
+      "kind": "news",
+      "score": 3.63
+    },
+    {
+      "id": "7882989d4c02c9",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
       "title": "La parfumerie de niche fleure bon le succès",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c134f2bd6479e8dbec66cfbd5a884&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fla-parfumerie-de-niche-fleure-bon-le-succes&c=4764047932742503601&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d16878b1d4a949d31638f4c416a4b&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fla-parfumerie-de-niche-fleure-bon-le-succes&c=4764047932742503601&mkt=en-us",
       "source": "Bing News",
       "published": "2026-12-11T02:09:00+00:00",
       "kind": "news",
-      "score": 3.81
+      "score": 3.54
     },
     {
-      "id": "109619d2cdad66",
+      "id": "60f3b26c8f5cfb",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
       "title": "Énergie : la crise pétrolière agit comme un électrochoc pour le développement des biocarburants",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c134f2bd6479e8dbec66cfbd5a884&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fenergie-la-crise-petroliere-agit-comme-un-electrochoc-pour-le-developpement-des-biocarburants&c=361993531107012179&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d16878b1d4a949d31638f4c416a4b&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fenergie-la-crise-petroliere-agit-comme-un-electrochoc-pour-le-developpement-des-biocarburants&c=361993531107012179&mkt=en-us",
       "source": "Bing News",
       "published": "2026-12-09T16:00:00+00:00",
       "kind": "news",
-      "score": 3.31
+      "score": 3.04
     },
     {
-      "id": "bcee104e2fa6e2",
+      "id": "d97f702fee42b2",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
       "title": "Téléfilms de Noël : les entreprises françaises cachées derrière vos clichés préférés",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c134f2bd6479e8dbec66cfbd5a884&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2ftelefilms-de-noel-les-entreprises-francaises-cachees-derriere-vos-cliches-preferes&c=7185177149914108287&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d16878b1d4a949d31638f4c416a4b&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2ftelefilms-de-noel-les-entreprises-francaises-cachees-derriere-vos-cliches-preferes&c=7185177149914108287&mkt=en-us",
       "source": "Bing News",
       "published": "2026-12-09T01:06:00+00:00",
       "kind": "news",
-      "score": 3.09
+      "score": 2.82
     },
     {
-      "id": "1f520ba0862142",
+      "id": "0caec4a57e0397",
+      "topic": "funding",
+      "topicLabel": "Aides & appels à projets",
+      "title": "5 vitrines et illuminations de Noël pour sublimer les fêtes",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d16878b1d4a949d31638f4c416a4b&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2f5-vitrines-et-illuminations-de-noel-pour-sublimer-les-fetes&c=1827450655270860498&mkt=en-us",
+      "source": "Bing News",
+      "published": "2026-12-08T00:57:00+00:00",
+      "kind": "news",
+      "score": 2.47
+    },
+    {
+      "id": "d48c35af105a70",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
       "title": "8 marchés de Noël incontournables : les recettes d'un succès économique",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c134f2bd6479e8dbec66cfbd5a884&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2f8-marches-de-noel-incontournables-les-recettes-dun-succes-economique&c=13243282397614084826&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d16878b1d4a949d31638f4c416a4b&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2f8-marches-de-noel-incontournables-les-recettes-dun-succes-economique&c=13243282397614084826&mkt=en-us",
       "source": "Bing News",
       "published": "2026-12-07T16:00:00+00:00",
       "kind": "news",
-      "score": 2.61
+      "score": 2.34
     },
     {
-      "id": "64e53487de23a2",
+      "id": "2f687c11f7f801",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
       "title": "Catch'Up du Hub : Community Led Growth : Quand la communauté devient un levier de croissance",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c134f2bd6479e8dbec66cfbd5a884&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-evenements%2fcatchup-du-hub-community-led-growth-quand-la-communaute-devient-un-levier-de-croissance&c=11217931035962695588&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d16878b1d4a949d31638f4c416a4b&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-evenements%2fcatchup-du-hub-community-led-growth-quand-la-communaute-devient-un-levier-de-croissance&c=11217931035962695588&mkt=en-us",
       "source": "Bing News",
       "published": "2026-12-07T08:11:00+00:00",
       "kind": "news",
-      "score": 2.5
-    },
-    {
-      "id": "c9767324f2ad6a",
-      "topic": "funding",
-      "topicLabel": "Aides & appels à projets",
-      "title": "Silent Waves lève 8 millions d'euros pour accélérer son développement industriel",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c134f2bd6479e8dbec66cfbd5a884&url=https%3a%2f%2fpresse.bpifrance.fr%2fsilent-waves-leve-8-millions-deuros-pour-accelerer-son-developpement-industriel%2f%3flang%3dfra&c=3568355848570217273&mkt=en-us",
-      "source": "Bing News",
-      "published": "2026-12-03T02:56:00+00:00",
-      "kind": "news",
-      "score": 1.02
+      "score": 2.23
     }
   ],
   "status": "ok",
@@ -131,6 +131,6 @@
     "France ↔ Algérie: Google News: aucun résultat récent | Bing News: aucun résultat récent",
     "Web & freelance: Google News: aucun résultat récent | Bing News: aucun résultat récent",
     "Économie durable: Google News: aucun résultat récent | Bing News: aucun résultat récent",
-    "Marché & concurrence: Google News: aucun résultat récent | Bing News: aucun résultat récent"
+    "Marché & concurrence: Google News: HTTPError: HTTP Error 429: Too Many Requests | Bing News: aucun résultat récent"
   ]
 }
