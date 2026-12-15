@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T14:17:19.280457+00:00",
+  "generatedAt": "2026-12-15T13:59:40.410192+00:00",
   "topics": [
     {
       "id": "ai",
@@ -44,15 +44,15 @@
       "source": "Bpifrance",
       "published": "2026-12-12T22:51:42+00:00",
       "kind": "news",
-      "score": 3.43
+      "score": 3.08
     }
   ],
   "status": "ok",
   "errors": [
     "IA & outils: Google News: aucun résultat récent | Bing News: aucun résultat récent",
-    "SaaS & business: Google News: HTTPError: HTTP Error 429: Too Many Requests | Bing News: aucun résultat récent",
+    "SaaS & business: Google News: aucun résultat récent | Bing News: aucun résultat récent",
     "France ↔ Algérie: Google News: aucun résultat récent | Bing News: aucun résultat récent",
-    "Web & freelance: Google News: aucun résultat récent | Bing News: ParseError: not well-formed (invalid token): line 1, column 41",
+    "Web & freelance: Google News: aucun résultat récent | Bing News: aucun résultat récent",
     "Économie durable: Google News: aucun résultat récent | Bing News: aucun résultat récent",
     "Marché & concurrence: Google News: aucun résultat récent | Bing News: aucun résultat récent"
   ]
