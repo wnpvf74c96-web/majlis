@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T08:38:25.809919+00:00",
+  "generatedAt": "2026-12-16T21:08:16.082441+00:00",
   "topics": [
     {
       "id": "ai",
@@ -44,7 +44,7 @@
       "source": "Bpifrance",
       "published": "2026-12-12T22:51:42+00:00",
       "kind": "news",
-      "score": 2.81
+      "score": 2.63
     }
   ],
   "status": "ok",
