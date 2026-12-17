@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T05:58:27.195653+00:00",
+  "generatedAt": "2026-12-17T13:15:09.138901+00:00",
   "topics": [
     {
       "id": "ai",
@@ -44,7 +44,7 @@
       "source": "Bpifrance",
       "published": "2026-12-12T22:51:42+00:00",
       "kind": "news",
-      "score": 2.5
+      "score": 2.39
     }
   ],
   "status": "ok",
@@ -54,6 +54,6 @@
     "France ↔ Algérie: Google News: aucun résultat récent | Bing News: aucun résultat récent",
     "Web & freelance: Google News: aucun résultat récent | Bing News: aucun résultat récent",
     "Économie durable: Google News: aucun résultat récent | Bing News: aucun résultat récent",
-    "Marché & concurrence: Google News: aucun résultat récent | Bing News: aucun résultat récent"
+    "Marché & concurrence: Google News: HTTPError: HTTP Error 429: Too Many Requests | Bing News: aucun résultat récent"
   ]
 }
