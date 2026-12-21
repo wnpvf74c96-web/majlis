@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T21:40:12.782678+00:00",
+  "generatedAt": "2026-12-21T05:46:59.810396+00:00",
   "topics": [
     {
       "id": "ai",
@@ -44,27 +44,16 @@
       "source": "Bpifrance",
       "published": "2026-12-19T16:05:23+00:00",
       "kind": "news",
-      "score": 3.57
-    },
-    {
-      "id": "12371f43dc8309",
-      "topic": "ai",
-      "topicLabel": "IA & outils",
-      "title": "Intelligence artificielle",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b284b3deba5457a9bdab3285d4b6ae5&url=https%3a%2f%2fwww.consilium.europa.eu%2ffr%2ftopics%2fartificial-intelligence%2f&c=4317748245918512356&mkt=en-us",
-      "source": "Bing News",
-      "published": "2026-12-14T16:00:00+00:00",
-      "kind": "news",
-      "score": 1.82
+      "score": 3.45
     }
   ],
   "status": "ok",
   "errors": [
+    "IA & outils: Google News: aucun résultat récent | Bing News: aucun résultat récent",
     "SaaS & business: Google News: aucun résultat récent | Bing News: aucun résultat récent",
     "France ↔ Algérie: Google News: aucun résultat récent | Bing News: aucun résultat récent",
     "Web & freelance: Google News: aucun résultat récent | Bing News: aucun résultat récent",
     "Économie durable: Google News: aucun résultat récent | Bing News: aucun résultat récent",
-    "Marché & concurrence: Google News: aucun résultat récent | Bing News: aucun résultat récent",
-    "Réglementation: Google News: aucun résultat récent | Bing News: aucun résultat récent"
+    "Marché & concurrence: Google News: aucun résultat récent | Bing News: aucun résultat récent"
   ]
 }
