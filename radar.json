@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T00:41:58.909988+00:00",
+  "generatedAt": "2026-12-22T14:10:57.705707+00:00",
   "topics": [
     {
       "id": "ai",
@@ -36,101 +36,112 @@
   ],
   "items": [
     {
-      "id": "1a6dbf7aa49b1a",
+      "id": "e7a936d6646a3a",
+      "topic": "funding",
+      "topicLabel": "Aides & appels à projets",
+      "title": "Pour les fêtes, découvrez le Pithiviers d'Alexandre Chambat (Eskal)",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a84f4b6ae49a585ce42a1de1d5a79&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fpour-les-fetes-decouvrez-le-pithiviers-dalexandre-chambat-eskal&c=15582595330237314950&mkt=en-us",
+      "source": "Bing News",
+      "published": "2026-12-21T16:00:00+00:00",
+      "kind": "new",
+      "score": 5.68
+    },
+    {
+      "id": "bf862a43da1b33",
+      "topic": "funding",
+      "topicLabel": "Aides & appels à projets",
+      "title": "Les vœux (très) secrets des entrepreneurs #4 – Ariane Daguin",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a84f4b6ae49a585ce42a1de1d5a79&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fles-voeux-tres-secrets-des-entrepreneurs-4-ariane-daguin&c=13287719012502298480&mkt=en-us",
+      "source": "Bing News",
+      "published": "2026-12-21T16:00:00+00:00",
+      "kind": "news",
+      "score": 3.68
+    },
+    {
+      "id": "cc86eae0402334",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
       "title": "La dinde aux marrons du chef Eric Frechon revisitée pour Noël",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29c7884eb6459bb34184a7d8c3164e&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fla-dinde-aux-marrons-du-chef-eric-frechon-revisitee-pour-noel&c=16552867778437991726&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a84f4b6ae49a585ce42a1de1d5a79&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fla-dinde-aux-marrons-du-chef-eric-frechon-revisitee-pour-noel&c=16552867778437991726&mkt=en-us",
       "source": "Bing News",
       "published": "2026-12-20T16:00:00+00:00",
       "kind": "news",
-      "score": 3.52
+      "score": 3.33
     },
     {
-      "id": "49953dcb74c31f",
+      "id": "b0c7547a8e3327",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
       "title": "Dans les coulisses de Noël chez Ladurée avec le chef pâtissier Julien Alvarez",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29c7884eb6459bb34184a7d8c3164e&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fdans-les-coulisses-de-noel-chez-laduree-avec-le-chef-patissier-julien-alvarez&c=16935810378725710878&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a84f4b6ae49a585ce42a1de1d5a79&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fdans-les-coulisses-de-noel-chez-laduree-avec-le-chef-patissier-julien-alvarez&c=16935810378725710878&mkt=en-us",
       "source": "Bing News",
       "published": "2026-12-18T02:06:00+00:00",
       "kind": "news",
-      "score": 2.62
+      "score": 2.42
     },
     {
-      "id": "c8aac8c07a88de",
-      "topic": "funding",
-      "topicLabel": "Aides & appels à projets",
-      "title": "Ateliers de Nîmes, une marque de jeans qui tisse patiemment sa toile",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29c7884eb6459bb34184a7d8c3164e&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fateliers-de-nimes-une-marque-de-jeans-qui-tisse-patiemment-sa-toile&c=5451228659317909380&mkt=en-us",
-      "source": "Bing News",
-      "published": "2026-12-17T23:00:00+00:00",
-      "kind": "news",
-      "score": 2.58
-    },
-    {
-      "id": "f9accd47479292",
+      "id": "9ecb975204ffed",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
       "title": "Les vœux (très) secrets des entrepreneurs #3 – Isabelle Carron",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29c7884eb6459bb34184a7d8c3164e&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fles-voeux-tres-secrets-des-entrepreneurs-3-isabelle-carron&c=3914799765796984545&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a84f4b6ae49a585ce42a1de1d5a79&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fles-voeux-tres-secrets-des-entrepreneurs-3-isabelle-carron&c=3914799765796984545&mkt=en-us",
       "source": "Bing News",
       "published": "2026-12-17T07:29:00+00:00",
       "kind": "news",
-      "score": 2.35
+      "score": 2.15
     },
     {
-      "id": "d983676072a33b",
+      "id": "7145f1b2e06c9d",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
       "title": "Les vœux (très) secrets des entrepreneurs #3 – Isabelle Caron",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29c7884eb6459bb34184a7d8c3164e&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fles-voeux-tres-secrets-des-entrepreneurs-3-isabelle-caron&c=16774887757638441308&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a84f4b6ae49a585ce42a1de1d5a79&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fles-voeux-tres-secrets-des-entrepreneurs-3-isabelle-caron&c=16774887757638441308&mkt=en-us",
       "source": "Bing News",
       "published": "2026-12-17T07:29:00+00:00",
       "kind": "news",
-      "score": 2.35
+      "score": 2.15
     },
     {
-      "id": "5d4055d68ceaee",
+      "id": "94508a5d05e575",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
       "title": "Accessoires de mode : 5 marques françaises à offrir pour Noël",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29c7884eb6459bb34184a7d8c3164e&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2faccessoires-de-mode-5-marques-francaises-a-offrir-pour-noel&c=4225320448667927641&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a84f4b6ae49a585ce42a1de1d5a79&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2faccessoires-de-mode-5-marques-francaises-a-offrir-pour-noel&c=4225320448667927641&mkt=en-us",
       "source": "Bing News",
       "published": "2026-12-17T06:30:00+00:00",
       "kind": "news",
-      "score": 2.33
+      "score": 2.14
     },
     {
-      "id": "4648d5fd8831b8",
+      "id": "c82fda7bc74c2e",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
       "title": "5 marques françaises à offrir pour Noël",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29c7884eb6459bb34184a7d8c3164e&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2f5-marques-francaises-a-offrir-pour-noel&c=8589846545375770828&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a84f4b6ae49a585ce42a1de1d5a79&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2f5-marques-francaises-a-offrir-pour-noel&c=8589846545375770828&mkt=en-us",
       "source": "Bing News",
       "published": "2026-12-17T06:30:00+00:00",
       "kind": "news",
-      "score": 2.33
+      "score": 2.14
     },
     {
-      "id": "43089c47163c99",
+      "id": "c9697ffc9d9384",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
       "title": "Mistral AI finance son centre de calcul : comment la start-up combine capital, dette et garantie de l'État",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29c7884eb6459bb34184a7d8c3164e&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fmistral-ai-finance-son-centre-de-calcul-comment-la-start-combine-capital-dette-et-garantie-de-letat&c=1144206968313045736&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a84f4b6ae49a585ce42a1de1d5a79&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fmistral-ai-finance-son-centre-de-calcul-comment-la-start-combine-capital-dette-et-garantie-de-letat&c=1144206968313045736&mkt=en-us",
       "source": "Bing News",
       "published": "2026-12-17T00:32:00+00:00",
       "kind": "news",
-      "score": 2.25
+      "score": 2.05
     }
   ],
   "status": "ok",
   "errors": [
-    "IA & outils: Google News: HTTPError: HTTP Error 503: Service Unavailable | Bing News: aucun résultat récent",
-    "SaaS & business: Google News: HTTPError: HTTP Error 503: Service Unavailable | Bing News: aucun résultat récent",
-    "France ↔ Algérie: Google News: HTTPError: HTTP Error 503: Service Unavailable | Bing News: aucun résultat récent",
-    "Web & freelance: Google News: HTTPError: HTTP Error 503: Service Unavailable | Bing News: aucun résultat récent",
-    "Économie durable: Google News: HTTPError: HTTP Error 503: Service Unavailable | Bing News: aucun résultat récent",
-    "Marché & concurrence: Google News: HTTPError: HTTP Error 503: Service Unavailable | Bing News: aucun résultat récent"
+    "IA & outils: Google News: aucun résultat récent | Bing News: aucun résultat récent",
+    "SaaS & business: Google News: aucun résultat récent | Bing News: aucun résultat récent",
+    "France ↔ Algérie: Google News: aucun résultat récent | Bing News: aucun résultat récent",
+    "Web & freelance: Google News: aucun résultat récent | Bing News: aucun résultat récent",
+    "Économie durable: Google News: aucun résultat récent | Bing News: aucun résultat récent",
+    "Marché & concurrence: Google News: aucun résultat récent | Bing News: aucun résultat récent"
   ]
 }
