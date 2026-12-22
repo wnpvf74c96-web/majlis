@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T15:33:53.253846+00:00",
+  "generatedAt": "2026-12-22T00:41:58.909988+00:00",
   "topics": [
     {
       "id": "ai",
@@ -36,24 +36,101 @@
   ],
   "items": [
     {
-      "id": "b6c1382a6bdec5",
+      "id": "1a6dbf7aa49b1a",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
-      "title": "Liste des sessions - Bpifrance",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBtYWJYa1JQRVlReUIzNXRvS0ZNenNJMFpHUjllY1F1TC1ScUU2SUJ4ZzFLbzFXY3dMUWtqeTE2YWZGV3J1eThucmRxcEJsd0QwRXZpWTNsTHlma3dtcmExRzZtSU9ETHB5R3RKcGdVcw?oc=5",
-      "source": "Bpifrance",
-      "published": "2026-12-19T16:05:23+00:00",
+      "title": "La dinde aux marrons du chef Eric Frechon revisitée pour Noël",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29c7884eb6459bb34184a7d8c3164e&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fla-dinde-aux-marrons-du-chef-eric-frechon-revisitee-pour-noel&c=16552867778437991726&mkt=en-us",
+      "source": "Bing News",
+      "published": "2026-12-20T16:00:00+00:00",
       "kind": "news",
-      "score": 3.31
+      "score": 3.52
+    },
+    {
+      "id": "49953dcb74c31f",
+      "topic": "funding",
+      "topicLabel": "Aides & appels à projets",
+      "title": "Dans les coulisses de Noël chez Ladurée avec le chef pâtissier Julien Alvarez",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29c7884eb6459bb34184a7d8c3164e&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fdans-les-coulisses-de-noel-chez-laduree-avec-le-chef-patissier-julien-alvarez&c=16935810378725710878&mkt=en-us",
+      "source": "Bing News",
+      "published": "2026-12-18T02:06:00+00:00",
+      "kind": "news",
+      "score": 2.62
+    },
+    {
+      "id": "c8aac8c07a88de",
+      "topic": "funding",
+      "topicLabel": "Aides & appels à projets",
+      "title": "Ateliers de Nîmes, une marque de jeans qui tisse patiemment sa toile",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29c7884eb6459bb34184a7d8c3164e&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fateliers-de-nimes-une-marque-de-jeans-qui-tisse-patiemment-sa-toile&c=5451228659317909380&mkt=en-us",
+      "source": "Bing News",
+      "published": "2026-12-17T23:00:00+00:00",
+      "kind": "news",
+      "score": 2.58
+    },
+    {
+      "id": "f9accd47479292",
+      "topic": "funding",
+      "topicLabel": "Aides & appels à projets",
+      "title": "Les vœux (très) secrets des entrepreneurs #3 – Isabelle Carron",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29c7884eb6459bb34184a7d8c3164e&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fles-voeux-tres-secrets-des-entrepreneurs-3-isabelle-carron&c=3914799765796984545&mkt=en-us",
+      "source": "Bing News",
+      "published": "2026-12-17T07:29:00+00:00",
+      "kind": "news",
+      "score": 2.35
+    },
+    {
+      "id": "d983676072a33b",
+      "topic": "funding",
+      "topicLabel": "Aides & appels à projets",
+      "title": "Les vœux (très) secrets des entrepreneurs #3 – Isabelle Caron",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29c7884eb6459bb34184a7d8c3164e&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fles-voeux-tres-secrets-des-entrepreneurs-3-isabelle-caron&c=16774887757638441308&mkt=en-us",
+      "source": "Bing News",
+      "published": "2026-12-17T07:29:00+00:00",
+      "kind": "news",
+      "score": 2.35
+    },
+    {
+      "id": "5d4055d68ceaee",
+      "topic": "funding",
+      "topicLabel": "Aides & appels à projets",
+      "title": "Accessoires de mode : 5 marques françaises à offrir pour Noël",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29c7884eb6459bb34184a7d8c3164e&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2faccessoires-de-mode-5-marques-francaises-a-offrir-pour-noel&c=4225320448667927641&mkt=en-us",
+      "source": "Bing News",
+      "published": "2026-12-17T06:30:00+00:00",
+      "kind": "news",
+      "score": 2.33
+    },
+    {
+      "id": "4648d5fd8831b8",
+      "topic": "funding",
+      "topicLabel": "Aides & appels à projets",
+      "title": "5 marques françaises à offrir pour Noël",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29c7884eb6459bb34184a7d8c3164e&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2f5-marques-francaises-a-offrir-pour-noel&c=8589846545375770828&mkt=en-us",
+      "source": "Bing News",
+      "published": "2026-12-17T06:30:00+00:00",
+      "kind": "news",
+      "score": 2.33
+    },
+    {
+      "id": "43089c47163c99",
+      "topic": "funding",
+      "topicLabel": "Aides & appels à projets",
+      "title": "Mistral AI finance son centre de calcul : comment la start-up combine capital, dette et garantie de l'État",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29c7884eb6459bb34184a7d8c3164e&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fmistral-ai-finance-son-centre-de-calcul-comment-la-start-combine-capital-dette-et-garantie-de-letat&c=1144206968313045736&mkt=en-us",
+      "source": "Bing News",
+      "published": "2026-12-17T00:32:00+00:00",
+      "kind": "news",
+      "score": 2.25
     }
   ],
   "status": "ok",
   "errors": [
-    "IA & outils: Google News: aucun résultat récent | Bing News: aucun résultat récent",
-    "SaaS & business: Google News: aucun résultat récent | Bing News: aucun résultat récent",
-    "France ↔ Algérie: Google News: aucun résultat récent | Bing News: aucun résultat récent",
-    "Web & freelance: Google News: aucun résultat récent | Bing News: aucun résultat récent",
-    "Économie durable: Google News: aucun résultat récent | Bing News: aucun résultat récent",
-    "Marché & concurrence: Google News: aucun résultat récent | Bing News: aucun résultat récent"
+    "IA & outils: Google News: HTTPError: HTTP Error 503: Service Unavailable | Bing News: aucun résultat récent",
+    "SaaS & business: Google News: HTTPError: HTTP Error 503: Service Unavailable | Bing News: aucun résultat récent",
+    "France ↔ Algérie: Google News: HTTPError: HTTP Error 503: Service Unavailable | Bing News: aucun résultat récent",
+    "Web & freelance: Google News: HTTPError: HTTP Error 503: Service Unavailable | Bing News: aucun résultat récent",
+    "Économie durable: Google News: HTTPError: HTTP Error 503: Service Unavailable | Bing News: aucun résultat récent",
+    "Marché & concurrence: Google News: HTTPError: HTTP Error 503: Service Unavailable | Bing News: aucun résultat récent"
   ]
 }
