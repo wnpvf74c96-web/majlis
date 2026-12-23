@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T23:12:01.486263+00:00",
+  "generatedAt": "2026-12-23T06:07:37.828480+00:00",
   "topics": [
     {
       "id": "ai",
@@ -44,7 +44,7 @@
       "source": "economie.gouv.fr",
       "published": "2026-12-22T00:21:55+00:00",
       "kind": "news",
-      "score": 3.67
+      "score": 3.57
     },
     {
       "id": "b6c1382a6bdec5",
@@ -55,16 +55,27 @@
       "source": "Bpifrance",
       "published": "2026-12-19T16:05:23+00:00",
       "kind": "news",
-      "score": 2.85
+      "score": 2.75
+    },
+    {
+      "id": "7e23e6673e3857",
+      "topic": "ai",
+      "topicLabel": "IA & outils",
+      "title": "IA : le Canada multiplie les alliances pour s’émanciper de la Silicon Valley",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b652a927f4ee380c400c1996fcba3&url=https%3a%2f%2fwww.msn.com%2ffr-ca%2factualites%2ftechnologie%2fia-le-canada-multiplie-les-alliances-pour-s-%25C3%25A9manciper-de-la-silicon-valley%2far-AA2jLrpI&c=8785315527372626460&mkt=fr-ca",
+      "source": "Bing News",
+      "published": "2026-12-17T05:55:41+00:00",
+      "kind": "news",
+      "score": 1.9
     }
   ],
   "status": "ok",
   "errors": [
-    "IA & outils: Google News: aucun résultat récent | Bing News: aucun résultat récent",
     "SaaS & business: Google News: aucun résultat récent | Bing News: aucun résultat récent",
-    "France ↔ Algérie: Google News: aucun résultat récent | Bing News: aucun résultat récent",
-    "Web & freelance: Google News: aucun résultat récent | Bing News: aucun résultat récent",
+    "France ↔ Algérie: Google News: aucun résultat récent | Bing News: ParseError: not well-formed (invalid token): line 1, column 41",
+    "Web & freelance: Google News: aucun résultat récent | Bing News: ParseError: not well-formed (invalid token): line 1, column 41",
     "Économie durable: Google News: aucun résultat récent | Bing News: aucun résultat récent",
-    "Marché & concurrence: Google News: aucun résultat récent | Bing News: aucun résultat récent"
+    "Marché & concurrence: Google News: aucun résultat récent | Bing News: aucun résultat récent",
+    "Réglementation: Google News: aucun résultat récent | Bing News: aucun résultat récent"
   ]
 }
