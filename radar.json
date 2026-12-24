@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T06:13:59.704947+00:00",
+  "generatedAt": "2026-12-24T14:02:37.933864+00:00",
   "topics": [
     {
       "id": "ai",
@@ -44,7 +44,7 @@
       "source": "economie.gouv.fr",
       "published": "2026-12-22T00:21:55+00:00",
       "kind": "news",
-      "score": 3.21
+      "score": 3.1
     },
     {
       "id": "b6c1382a6bdec5",
@@ -55,16 +55,16 @@
       "source": "Bpifrance",
       "published": "2026-12-19T16:05:23+00:00",
       "kind": "news",
-      "score": 2.39
+      "score": 2.28
     }
   ],
   "status": "ok",
   "errors": [
     "IA & outils: Google News: aucun résultat récent | Bing News: aucun résultat récent",
-    "SaaS & business: Google News: aucun résultat récent | Bing News: ParseError: not well-formed (invalid token): line 1, column 41",
-    "France ↔ Algérie: Google News: aucun résultat récent | Bing News: aucun résultat récent",
+    "SaaS & business: Google News: aucun résultat récent | Bing News: aucun résultat récent",
+    "France ↔ Algérie: Google News: aucun résultat récent | Bing News: ParseError: not well-formed (invalid token): line 1, column 41",
     "Web & freelance: Google News: aucun résultat récent | Bing News: aucun résultat récent",
     "Économie durable: Google News: aucun résultat récent | Bing News: aucun résultat récent",
-    "Marché & concurrence: Google News: HTTPError: HTTP Error 429: Too Many Requests | Bing News: ParseError: not well-formed (invalid token): line 1, column 41"
+    "Marché & concurrence: Google News: aucun résultat récent | Bing News: aucun résultat récent"
   ]
 }
