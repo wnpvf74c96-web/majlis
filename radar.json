@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T13:56:06.082131+00:00",
+  "generatedAt": "2026-12-25T22:59:18.187837+00:00",
   "topics": [
     {
       "id": "ai",
@@ -44,7 +44,7 @@
       "source": "economie.gouv.fr",
       "published": "2026-12-22T00:21:55+00:00",
       "kind": "news",
-      "score": 2.75
+      "score": 2.62
     }
   ],
   "status": "ok",
@@ -53,7 +53,7 @@
     "SaaS & business: Google News: aucun résultat récent | Bing News: aucun résultat récent",
     "France ↔ Algérie: Google News: aucun résultat récent | Bing News: aucun résultat récent",
     "Web & freelance: Google News: aucun résultat récent | Bing News: aucun résultat récent",
-    "Économie durable: Google News: aucun résultat récent | Bing News: aucun résultat récent",
+    "Économie durable: Google News: aucun résultat récent | Bing News: ParseError: not well-formed (invalid token): line 1, column 41",
     "Marché & concurrence: Google News: aucun résultat récent | Bing News: aucun résultat récent"
   ]
 }
