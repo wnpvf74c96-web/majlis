@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T22:59:45.077916+00:00",
+  "generatedAt": "2026-12-25T06:12:06.452260+00:00",
   "topics": [
     {
       "id": "ai",
@@ -44,7 +44,7 @@
       "source": "economie.gouv.fr",
       "published": "2026-12-22T00:21:55+00:00",
       "kind": "news",
-      "score": 2.97
+      "score": 2.86
     }
   ],
   "status": "ok",
