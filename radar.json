@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T13:15:12.470752+00:00",
+  "generatedAt": "2026-12-26T21:55:54.314116+00:00",
   "topics": [
     {
       "id": "ai",
@@ -36,134 +36,24 @@
   ],
   "items": [
     {
-      "id": "33b3de8f1418a6",
+      "id": "4300664b30f1f5",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
-      "title": "Pour les fêtes, découvrez le Pithiviers d'Alexandre Chambat (Eskal)",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fbe0df0a74d69872f49ecefb13795&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fpour-les-fetes-decouvrez-le-pithiviers-dalexandre-chambat-eskal&c=15582595330237314950&mkt=en-us",
-      "source": "Bing News",
-      "published": "2026-12-21T16:00:00+00:00",
-      "kind": "new",
-      "score": 4.29
-    },
-    {
-      "id": "f5e1b78ae338dd",
-      "topic": "funding",
-      "topicLabel": "Aides & appels à projets",
-      "title": "Les vœux (très) secrets des entrepreneurs #7 – Lionel Pelletier",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fbe0df0a74d69872f49ecefb13795&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fles-voeux-tres-secrets-des-entrepreneurs-7-lionel-pelletier&c=9187442515398908137&mkt=en-us",
-      "source": "Bing News",
-      "published": "2026-12-24T16:00:00+00:00",
-      "kind": "news",
-      "score": 3.34
-    },
-    {
-      "id": "b96285d68ea523",
-      "topic": "funding",
-      "topicLabel": "Aides & appels à projets",
-      "title": "Halio Galerie, la plateforme d'art et d'artisanat qui valorise le savoir-faire des retraités",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fbe0df0a74d69872f49ecefb13795&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fhalio-galerie-la-plateforme-dart-et-dartisanat-qui-valorise-le-savoir-faire-des-retraites&c=9841473873482164781&mkt=en-us",
-      "source": "Bing News",
-      "published": "2026-12-23T16:00:00+00:00",
-      "kind": "news",
-      "score": 2.99
-    },
-    {
-      "id": "64842d265bcdf9",
-      "topic": "funding",
-      "topicLabel": "Aides & appels à projets",
-      "title": "Les vœux (très) secrets des entrepreneurs #5 – Frédéric Costa",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fbe0df0a74d69872f49ecefb13795&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fles-voeux-tres-secrets-des-entrepreneurs-5-frederic-costa&c=15083397544783889126&mkt=en-us",
-      "source": "Bing News",
-      "published": "2026-12-22T16:01:00+00:00",
-      "kind": "news",
-      "score": 2.64
-    },
-    {
-      "id": "6c5529e8590199",
-      "topic": "funding",
-      "topicLabel": "Aides & appels à projets",
-      "title": "Les vœux (très) secrets des entrepreneurs #4 – Ariane Daguin",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fbe0df0a74d69872f49ecefb13795&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fles-voeux-tres-secrets-des-entrepreneurs-4-ariane-daguin&c=13287719012502298480&mkt=en-us",
-      "source": "Bing News",
-      "published": "2026-12-21T16:00:00+00:00",
+      "title": "Rapport économique social et financier - economie.gouv.fr",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcWZkRzl5dm01dUJodUNSSmZleE9XaXlwaTZPbU9ZQzlIM3pzOTJVNXZQLUZJdS1uR0dDWHBJZy1LOWVXa0E2WXl4c1ZHU0ZtU2dFMnkzeGhBdzViV2RaM3V2YVFzd0M5WDBONXVrMjR4LV9lN0JaVnFXYWl1Z0Z4UG16Y2NDTWoxNEJ6OTlGWnItQzczdlpwSS1GS1BsMmlvWm9VMHpzX0lkeDdTdGc?oc=5",
+      "source": "economie.gouv.fr",
+      "published": "2026-12-22T00:21:55+00:00",
       "kind": "news",
       "score": 2.29
-    },
-    {
-      "id": "9152a0c6c5322e",
-      "topic": "funding",
-      "topicLabel": "Aides & appels à projets",
-      "title": "La dinde aux marrons du chef Eric Frechon revisitée pour Noël",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fbe0df0a74d69872f49ecefb13795&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fla-dinde-aux-marrons-du-chef-eric-frechon-revisitee-pour-noel&c=16552867778437991726&mkt=en-us",
-      "source": "Bing News",
-      "published": "2026-12-20T21:30:00+00:00",
-      "kind": "news",
-      "score": 2.02
-    },
-    {
-      "id": "1596d88e4f4cf2",
-      "topic": "funding",
-      "topicLabel": "Aides & appels à projets",
-      "title": "Dans les coulisses de Noël chez Ladurée avec le chef pâtissier Julien Alvarez",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fbe0df0a74d69872f49ecefb13795&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fdans-les-coulisses-de-noel-chez-laduree-avec-le-chef-patissier-julien-alvarez&c=16935810378725710878&mkt=en-us",
-      "source": "Bing News",
-      "published": "2026-12-18T02:06:00+00:00",
-      "kind": "news",
-      "score": 1.04
-    },
-    {
-      "id": "54fa337cd01a7b",
-      "topic": "funding",
-      "topicLabel": "Aides & appels à projets",
-      "title": "Les vœux (très) secrets des entrepreneurs #3 – Isabelle Carron",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fbe0df0a74d69872f49ecefb13795&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fles-voeux-tres-secrets-des-entrepreneurs-3-isabelle-carron&c=3914799765796984545&mkt=en-us",
-      "source": "Bing News",
-      "published": "2026-12-17T07:29:00+00:00",
-      "kind": "news",
-      "score": 0.77
-    },
-    {
-      "id": "e499068253cb53",
-      "topic": "funding",
-      "topicLabel": "Aides & appels à projets",
-      "title": "Les vœux (très) secrets des entrepreneurs #3 – Isabelle Caron",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fbe0df0a74d69872f49ecefb13795&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fles-voeux-tres-secrets-des-entrepreneurs-3-isabelle-caron&c=16774887757638441308&mkt=en-us",
-      "source": "Bing News",
-      "published": "2026-12-17T07:29:00+00:00",
-      "kind": "news",
-      "score": 0.77
-    },
-    {
-      "id": "247f8c93ed9155",
-      "topic": "funding",
-      "topicLabel": "Aides & appels à projets",
-      "title": "Accessoires de mode : 5 marques françaises à offrir pour Noël",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fbe0df0a74d69872f49ecefb13795&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2faccessoires-de-mode-5-marques-francaises-a-offrir-pour-noel&c=4225320448667927641&mkt=en-us",
-      "source": "Bing News",
-      "published": "2026-12-17T06:30:00+00:00",
-      "kind": "news",
-      "score": 0.75
-    },
-    {
-      "id": "57d23ee0fcaf0f",
-      "topic": "funding",
-      "topicLabel": "Aides & appels à projets",
-      "title": "Mistral AI finance son centre de calcul : comment la start-up combine capital, dette et garantie de l'État",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fbe0df0a74d69872f49ecefb13795&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fmistral-ai-finance-son-centre-de-calcul-comment-la-start-combine-capital-dette-et-garantie-de-letat&c=1144206968313045736&mkt=en-us",
-      "source": "Bing News",
-      "published": "2026-12-17T00:32:00+00:00",
-      "kind": "news",
-      "score": 0.66
     }
   ],
   "status": "ok",
   "errors": [
-    "IA & outils: Google News: HTTPError: HTTP Error 503: Service Unavailable | Bing News: aucun résultat récent",
-    "SaaS & business: Google News: HTTPError: HTTP Error 503: Service Unavailable | Bing News: aucun résultat récent",
-    "France ↔ Algérie: Google News: HTTPError: HTTP Error 503: Service Unavailable | Bing News: aucun résultat récent",
-    "Web & freelance: Google News: HTTPError: HTTP Error 503: Service Unavailable | Bing News: aucun résultat récent",
-    "Économie durable: Google News: HTTPError: HTTP Error 503: Service Unavailable | Bing News: aucun résultat récent",
-    "Marché & concurrence: Google News: HTTPError: HTTP Error 503: Service Unavailable | Bing News: aucun résultat récent"
+    "IA & outils: Google News: aucun résultat récent | Bing News: aucun résultat récent",
+    "SaaS & business: Google News: aucun résultat récent | Bing News: aucun résultat récent",
+    "France ↔ Algérie: Google News: aucun résultat récent | Bing News: aucun résultat récent",
+    "Web & freelance: Google News: aucun résultat récent | Bing News: aucun résultat récent",
+    "Économie durable: Google News: aucun résultat récent | Bing News: aucun résultat récent",
+    "Marché & concurrence: Google News: aucun résultat récent | Bing News: aucun résultat récent"
   ]
 }
