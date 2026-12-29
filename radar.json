@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T07:15:28.303884+00:00",
+  "generatedAt": "2026-12-29T20:01:19.898884+00:00",
   "topics": [
     {
       "id": "ai",
@@ -36,103 +36,114 @@
   ],
   "items": [
     {
-      "id": "f478f5fc67cd58",
+      "id": "49a78d7aa7a006",
+      "topic": "funding",
+      "topicLabel": "Aides & appels à projets",
+      "title": "Martial Fixot (Chimirec) : « Travailler pour prendre soin de la planète me procure un vrai sentiment de fierté »",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b341193b6934c1fae506cfdbb9264cb&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fmartial-fixot-chimirec-travailler-pour-prendre-soin-de-la-planete-me-procure-un-vrai-sentiment-de-fierte&c=9931642359803583288&mkt=en-us",
+      "source": "Bing News",
+      "published": "2026-12-28T23:01:00+00:00",
+      "kind": "news",
+      "score": 3.69
+    },
+    {
+      "id": "a8e0836728fb9f",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
       "title": "Les vœux (très) secrets des entrepreneurs #8 – Fanny Fortin Descamps et Edwina Réthoré",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b335e14cb6d40c0a82a915a40bd110f&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fles-voeux-tres-secrets-des-entrepreneurs-8-fanny-fortin-descamps-et-edwina-rethore&c=4222617774427384546&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b341193b6934c1fae506cfdbb9264cb&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fles-voeux-tres-secrets-des-entrepreneurs-8-fanny-fortin-descamps-et-edwina-rethore&c=4222617774427384546&mkt=en-us",
       "source": "Bing News",
       "published": "2026-12-28T15:59:00+00:00",
       "kind": "news",
-      "score": 3.78
+      "score": 3.59
     },
     {
-      "id": "ce563a4dc9426b",
+      "id": "199c7724afbfbc",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
       "title": "Cadeau inutile ou qui déplaît ? Ces acteurs français lui offrent une seconde vie",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b335e14cb6d40c0a82a915a40bd110f&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fcadeau-inutile-ou-qui-deplait-ces-acteurs-francais-lui-offrent-une-seconde-vie&c=223582181602936334&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b341193b6934c1fae506cfdbb9264cb&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fcadeau-inutile-ou-qui-deplait-ces-acteurs-francais-lui-offrent-une-seconde-vie&c=223582181602936334&mkt=en-us",
       "source": "Bing News",
       "published": "2026-12-28T01:21:00+00:00",
       "kind": "news",
-      "score": 3.56
+      "score": 3.38
     },
     {
-      "id": "80b21e6906a188",
+      "id": "1bd892aeabf2b7",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
       "title": "Chaouki Sidhoum (Nedroma) : « Dans cette aventure, je n'ai rien fait seul »",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b335e14cb6d40c0a82a915a40bd110f&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fchaouki-sidhoum-nedroma-dans-cette-aventure-je-nai-rien-fait-seul&c=15162557664696061533&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b341193b6934c1fae506cfdbb9264cb&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fchaouki-sidhoum-nedroma-dans-cette-aventure-je-nai-rien-fait-seul&c=15162557664696061533&mkt=en-us",
       "source": "Bing News",
       "published": "2026-12-27T23:00:00+00:00",
       "kind": "news",
-      "score": 3.53
+      "score": 3.34
     },
     {
-      "id": "3747166528e1ea",
+      "id": "0b4eb413363d23",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
       "title": "Tablées en fête : la tartiflette versus l’aligot",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b335e14cb6d40c0a82a915a40bd110f&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2ftablees-en-fete-la-tartiflette-versus-laligot&c=13447365761963467159&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b341193b6934c1fae506cfdbb9264cb&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2ftablees-en-fete-la-tartiflette-versus-laligot&c=13447365761963467159&mkt=en-us",
       "source": "Bing News",
       "published": "2026-12-27T16:00:00+00:00",
       "kind": "news",
-      "score": 3.43
+      "score": 3.24
     },
     {
-      "id": "df233370e6936f",
+      "id": "c321af1b85dcff",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
       "title": "Pour les fêtes, découvrez le Pithiviers d'Alexandre Chambat (Eskal)",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b335e14cb6d40c0a82a915a40bd110f&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fpour-les-fetes-decouvrez-le-pithiviers-dalexandre-chambat-eskal&c=15582595330237314950&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b341193b6934c1fae506cfdbb9264cb&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fpour-les-fetes-decouvrez-le-pithiviers-dalexandre-chambat-eskal&c=15582595330237314950&mkt=en-us",
       "source": "Bing News",
       "published": "2026-12-21T16:00:00+00:00",
       "kind": "new",
-      "score": 3.33
+      "score": 3.14
     },
     {
-      "id": "7e3ac0b04cfa84",
+      "id": "5d289dc7f0c21f",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
       "title": "Les vœux (très) secrets des entrepreneurs #7 – Lionel Pelletier",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b335e14cb6d40c0a82a915a40bd110f&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fles-voeux-tres-secrets-des-entrepreneurs-7-lionel-pelletier&c=9187442515398908137&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b341193b6934c1fae506cfdbb9264cb&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fles-voeux-tres-secrets-des-entrepreneurs-7-lionel-pelletier&c=9187442515398908137&mkt=en-us",
       "source": "Bing News",
       "published": "2026-12-24T16:00:00+00:00",
       "kind": "news",
-      "score": 2.38
+      "score": 2.19
     },
     {
-      "id": "80d64afe613b47",
+      "id": "a88db606d4a092",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
       "title": "Les vœux (très) secrets des entrepreneurs #5 – Frédéric Costa",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b335e14cb6d40c0a82a915a40bd110f&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fles-voeux-tres-secrets-des-entrepreneurs-5-frederic-costa&c=15083397544783889126&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b341193b6934c1fae506cfdbb9264cb&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fles-voeux-tres-secrets-des-entrepreneurs-5-frederic-costa&c=15083397544783889126&mkt=en-us",
       "source": "Bing News",
       "published": "2026-12-22T16:01:00+00:00",
       "kind": "news",
-      "score": 1.68
+      "score": 1.49
     },
     {
-      "id": "6d21233c6fd1bf",
+      "id": "63298245aaf22e",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
       "title": "Les vœux (très) secrets des entrepreneurs #4 – Ariane Daguin",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b335e14cb6d40c0a82a915a40bd110f&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fles-voeux-tres-secrets-des-entrepreneurs-4-ariane-daguin&c=13287719012502298480&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b341193b6934c1fae506cfdbb9264cb&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fles-voeux-tres-secrets-des-entrepreneurs-4-ariane-daguin&c=13287719012502298480&mkt=en-us",
       "source": "Bing News",
       "published": "2026-12-21T16:00:00+00:00",
       "kind": "news",
-      "score": 1.33
+      "score": 1.14
     },
     {
-      "id": "e2ceffef046a2a",
+      "id": "938c9a0c59ff4b",
       "topic": "funding",
       "topicLabel": "Aides & appels à projets",
       "title": "La dinde aux marrons du chef Eric Frechon revisitée pour Noël",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b335e14cb6d40c0a82a915a40bd110f&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fla-dinde-aux-marrons-du-chef-eric-frechon-revisitee-pour-noel&c=16552867778437991726&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b341193b6934c1fae506cfdbb9264cb&url=https%3a%2f%2fbigmedia.bpifrance.fr%2fnos-actualites%2fla-dinde-aux-marrons-du-chef-eric-frechon-revisitee-pour-noel&c=16552867778437991726&mkt=en-us",
       "source": "Bing News",
       "published": "2026-12-20T21:30:00+00:00",
       "kind": "news",
-      "score": 1.06
+      "score": 0.87
     }
   ],
   "status": "ok",
@@ -140,8 +151,8 @@
     "IA & outils: Google News: aucun résultat récent | Bing News: aucun résultat récent",
     "SaaS & business: Google News: aucun résultat récent | Bing News: aucun résultat récent",
     "France ↔ Algérie: Google News: aucun résultat récent | Bing News: aucun résultat récent",
-    "Web & freelance: Google News: aucun résultat récent | Bing News: aucun résultat récent",
-    "Économie durable: Google News: aucun résultat récent | Bing News: aucun résultat récent",
+    "Web & freelance: Google News: HTTPError: HTTP Error 429: Too Many Requests | Bing News: aucun résultat récent",
+    "Économie durable: Google News: HTTPError: HTTP Error 429: Too Many Requests | Bing News: aucun résultat récent",
     "Marché & concurrence: Google News: aucun résultat récent | Bing News: aucun résultat récent"
   ]
 }
